@@ -40,7 +40,7 @@ dio-lookup cloudflare.com npm:express gh:facebook/react
 bun install -g dio-lookup        # or: git clone + bun link
 ```
 
-**Prebuilt binary** (no runtime needed): grab the right asset from [Releases](https://github.com/disclose/dio-lookup/releases). The binaries there are v0.1.0 and do not have `--nuclei`; install with `bun` or `npm` for the current version. Then:
+**Prebuilt binary** (no runtime needed): grab the right asset from the [latest release](https://github.com/disclose/dio-lookup/releases/latest), then:
 
 ```bash
 chmod +x dio-lookup && sudo mv dio-lookup /usr/local/bin/
