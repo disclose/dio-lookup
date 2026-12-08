@@ -43,7 +43,9 @@ bun install -g dio-lookup        # or: git clone + bun link
 **Prebuilt binary** (no runtime needed): grab the right asset from the [latest release](https://github.com/disclose/dio-lookup/releases/latest), then:
 
 ```bash
-chmod +x dio-lookup && sudo mv dio-lookup /usr/local/bin/
+# The file is named for your system: dio-lookup-darwin-arm64 (Apple silicon Mac),
+# dio-lookup-darwin-x64, dio-lookup-linux-arm64 or dio-lookup-linux-x64.
+chmod +x dio-lookup-darwin-arm64 && sudo mv dio-lookup-darwin-arm64 /usr/local/bin/dio-lookup
 ```
 
 ## Usage
